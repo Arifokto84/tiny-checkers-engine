@@ -17,7 +17,7 @@ T[1]=tuple(100+6*R[i]+(R[i]==0)*8 for i in range(32))
 T[3]=tuple(-(100+6*(7-R[i])+(R[i]==7)*8) for i in range(32))
 k=tuple(275+(3-abs(3-R[i]))+(3-abs(3-F[i])) for i in range(32))
 T[2]=k;T[4]=tuple(-v for v in k)
-B=12000;D=[0];Y={};K=[0]*64;H={};M=100000
+B=14000;D=[0];Y={};K=[0]*64;H={};M=100000
 class A(Exception):pass
 def j(b,s,p,t,a,z,g):
  w=7 if z==0 else 0;v=1 if z==0 else -1;o=False
