@@ -1,4 +1,4 @@
-# v5: black man advance bonus 8 (was 6); trial-4/5 mean Elo 1128 vs v4 1090
+# v7: back-rank guard 12 (was 8); trial-4/5 mean Elo 1170 vs v5 1074
 import json,os,sys,urllib.request as u
 R=[i//4 for i in range(32)];F=[(i%4)*2+(i//4)%2 for i in range(32)]
 N=['abcdefgh'[F[i]]+str(R[i]+1) for i in range(32)]
@@ -14,8 +14,8 @@ for i in range(32):
    if m>=0 and l>=0:j.append((d,m,l))
  S.append(s);J.append(j)
 T=[0]*5
-T[1]=tuple(100+8*R[i]+(R[i]==0)*8 for i in range(32))
-T[3]=tuple(-(100+6*(7-R[i])+(R[i]==7)*8) for i in range(32))
+T[1]=tuple(100+8*R[i]+(R[i]==0)*12 for i in range(32))
+T[3]=tuple(-(100+6*(7-R[i])+(R[i]==7)*12) for i in range(32))
 k=tuple(275+(3-abs(3-R[i]))+(3-abs(3-F[i])) for i in range(32))
 T[2]=k;T[4]=tuple(-v for v in k)
 B=14000;D=[0];Y={};K=[0]*64;H={};M=100000
